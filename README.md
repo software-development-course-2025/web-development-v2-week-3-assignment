@@ -21,7 +21,7 @@ It demonstrates the use of fundamental CSS properties and provides a clear visua
 
 ## 🌍 Live Demo
 If deployed via GitHub Pages:  
-👉 [View on GitHub Pages](https://augusto047.github.io/web-development-box-model/)
+👉 [View on GitHub Pages](https://software-development-course-2025.github.io/web-development-v2-week-3-assignment/)
 
 ## 👤 Author
 **Augusto Mate**
